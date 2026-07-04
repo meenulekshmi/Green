@@ -1,0 +1,125 @@
+{
+  "project_name": "GreenHuman",
+  "theme_strategy": {
+    "theme": "light_primary_with_dark_support",
+    "archetype": "Archetype 1 (Organic & Earthy) mixed with Archetype 5 (Luxury)",
+    "vibe": "Apple-inspired, Premium, Tactile, Minimalist, Health-Conscious"
+  },
+  "typography": {
+    "headings": {
+      "family": "Cabinet Grotesk",
+      "weights": ["400", "700", "900"],
+      "usage": "Use tight tracking (tracking-tight) for all headings above 32px. Use font-black for hero impact."
+    },
+    "body": {
+      "family": "Outfit",
+      "weights": ["300", "400", "500", "600"],
+      "usage": "Clean, airy body copy. Use leading-relaxed for paragraphs."
+    },
+    "labels": {
+      "style": "Uppercase, tiny text (text-xs), wide tracking (tracking-[0.2em]) for overlines and statuses."
+    }
+  },
+  "color_palette": {
+    "light": {
+      "background": "#FDFCF9",
+      "surface": "#FFFFFF",
+      "surface_glass": "rgba(255, 255, 255, 0.7)",
+      "primary": "#163321",
+      "primary_hover": "#234B33",
+      "secondary": "#94B49F",
+      "accent": "#E4EFE7",
+      "text_primary": "#0A0A0A",
+      "text_secondary": "#575F5A",
+      "border": "rgba(0, 0, 0, 0.05)",
+      "success": "#10B981",
+      "warning": "#F59E0B",
+      "danger": "#EF4444"
+    },
+    "dark": {
+      "background": "#0B0E0C",
+      "surface": "#131915",
+      "surface_glass": "rgba(19, 25, 21, 0.6)",
+      "primary": "#4ADE80",
+      "primary_hover": "#22C55E",
+      "secondary": "#2A3C31",
+      "accent": "#1A251E",
+      "text_primary": "#F9F8F6",
+      "text_secondary": "#A1ADA5",
+      "border": "rgba(255, 255, 255, 0.1)",
+      "success": "#34D399",
+      "warning": "#FBBF24",
+      "danger": "#F87171"
+    }
+  },
+  "spacing_and_layout": {
+    "general": "Generous spacing. Use p-6, p-8, and p-12 for containers. Ensure internal padding matches or exceeds outer margins.",
+    "borders": "Soft radiuses for large containers (rounded-2xl or rounded-3xl), fully rounded (rounded-full) for buttons and pills to emulate Apple's UI.",
+    "shadows": "Diffuse ambient shadows. Use shadow-[0_8px_32px_rgba(22,51,33,0.08)] for premium depth.",
+    "grids": "Use Bento grids for marketing pages (asymmetric spans). For dashboards, use tight 'Control Room' dense layouts."
+  },
+  "components": {
+    "buttons": "Pill-shaped (rounded-full), primary uses solid Matte Forest Green with cream text. Hover states must have explicit color changes.",
+    "cards_tactile": "Flat backgrounds, 1px subtle border, soft shadow. For light mode: bg-white border-black/5 shadow-sm. For dark mode: bg-[#131915] border-white/5.",
+    "glass_headers": "backdrop-blur-xl bg-white/70 (light) or bg-black/60 (dark). Must have a 1px delicate inner stroke at the bottom (border-b border-black/5).",
+    "inputs": "Shadcn UI customized. rounded-xl, bg-white/50 focus:ring-2 focus:ring-primary/20. Hide default borders unless active.",
+    "widgets": "Apple Health style. Circular progress rings for meal balances. Color-coded warnings (10 meals = secondary, 5 = warning, 0 = danger)."
+  },
+  "animations": {
+    "hover": "Subtle lift (-translate-y-1) and shadow increase on cards. Scale 1.02 on buttons.",
+    "transitions": "transition-all duration-300 ease-in-out.",
+    "page_load": "Staggered fade-in for lists and dashboard widgets.",
+    "libraries": "Framer Motion for structural layout transitions and complex component mounting."
+  },
+  "screens": {
+    "LandingPage": {
+      "hero": "Asymmetric bento grid. Big lifestyle imagery with overlap. Glassmorphism navigation. Clear CTAs for ₹6666/₹11111 plans.",
+      "features": "Tactile neumorphic cards showcasing daily scheduling and pausing.",
+      "pricing": "Two dominant cards. The Request Callback option should be styled as an organic, text-driven 'Editorial Ribbon' or minimal card."
+    },
+    "OnboardingForm": {
+      "layout": "Multi-step wizard. Centered, narrow max-w-lg container. Progress bar at the top.",
+      "fields": "Height, weight, age, gender, goal, food preference (veg/non-veg), activity level, allergies."
+    },
+    "CustomerDashboard": {
+      "layout": "Mobile-first standard App layout. Bottom navigation on mobile, sidebar on desktop.",
+      "meal_balance": "Prominent widget at the top. Circular progress showing meals used vs remaining. Warnings trigger at 10/5/0.",
+      "calendar": "Horizontal scrollable week view. User taps to toggle Lunch/Dinner/Both/Skip. Lock indicator (padlock icon) visible after 10 PM.",
+      "pause_flow": "Modal or bottom sheet with date pickers to select pause duration (1 day, 1 week, custom)."
+    },
+    "AdminDashboard": {
+      "layout": "Dense 'Control Room' grid. Achromatic neutrals with green strictly for gains/success. Sidebar navigation.",
+      "metrics": "Today's Lunch/Dinner count (Veg/Non-Veg split), active vs paused customers.",
+      "production_report": "Tabular view using Shadcn Tables. High contrast text for easy triage."
+    }
+  },
+  "media": {
+    "hero_image": {
+      "url": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA4Mzl8MHwxfHNlYXJjaHwxfHxwcmVtaXVtJTIwaGVhbHRoeSUyMGZvb2QlMjBib3dsJTIwc2FsYWR8ZW58MHx8fHwxNzgzMTg1ODMyfDA&ixlib=rb-4.1.0&q=85",
+      "description": "High-quality premium salad bowl, top-down view, perfect for hero section bento grids."
+    },
+    "lifestyle_office": {
+      "url": "https://images.unsplash.com/photo-1515683359900-6922e4964be1?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1OTV8MHwxfHNlYXJjaHwxfHxwZXJzb24lMjBlYXRpbmclMjBoZWFsdGh5JTIwbWVhbCUyMG9mZmljZXxlbnwwfHx8fDE3ODMxODU4MzJ8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Person working on laptop with a healthy meal, great for 'busy professional' testimonials or feature sections."
+    },
+    "background_texture": {
+      "url": "https://images.pexels.com/photos/8357144/pexels-photo-8357144.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "description": "Subtle green abstract gradient, use as a low-opacity background for the Onboarding form or Auth pages."
+    },
+    "meal_preview_1": {
+      "url": "https://images.unsplash.com/photo-1540420773420-3366772f4999?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA4Mzl8MHwxfHNlYXJjaHw0fHxwcmVtaXVtJTIwaGVhbHRoeSUyMGZvb2QlMjBib3dsJTIwc2FsYWR8ZW58MHx8fHwxNzgzMTg1ODMyfDA&ixlib=rb-4.1.0&q=85",
+      "description": "Close up of vibrant healthy food."
+    }
+  },
+  "testing": {
+    "attributes": "All interactive elements (buttons, inputs, meal toggles) MUST have data-testid attributes (e.g., data-testid='meal-toggle-lunch', data-testid='purchase-60-plan')."
+  },
+  "instructions_to_main_agent": [
+    "Install and use lucide-react for all iconography.",
+    "For typography, integrate 'Cabinet Grotesk' via Fontshare CDN and 'Outfit' via Google Fonts.",
+    "Strictly follow the color palette. Do not use default blue or purple anywhere.",
+    "Implement the UI using Shadcn components but strip default borders and apply the defined 'Tactile' styling.",
+    "Use Framer Motion for smooth transitions between Auth, Dashboard, and Scheduling views.",
+    "Ensure the Apple-inspired health rings (circular progress) are built for the meal balance widget."
+  ]
+}
